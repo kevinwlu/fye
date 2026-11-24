@@ -318,7 +318,7 @@ The theory of dialogical action and its characteristics: cooperation, unity, org
   * [Atul Gawande](https://en.wikipedia.org/wiki/Atul_Gawande)
 16. Be Open to the Flow
   * [Emma Seppälä](https://www.emmaseppala.com/)
-  * [Mihaly Csikszentmihalyi](https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi) 1934&mdash;2021]
+  * [Mihaly Csikszentmihalyi](https://en.wikipedia.org/wiki/Mihaly_Csikszentmihalyi) 1934&mdash;2021
   * [Sami Jo Small](https://en.wikipedia.org/wiki/Sami_Jo_Small)
 # Unit 5 – Reflection and Growth (Lessons 13–14): Showcasing Learning and Looking Forward
 ## Lesson 13 - Showcase Your Growth: Student Presentations and Reflections, Part I
