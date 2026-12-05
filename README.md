@@ -419,7 +419,7 @@
   * [William H. McLean](https://library.stevens.edu/archives/findingaids), Class of 1931
   * [Frederick Lewis Bissinger](https://web.stevens.edu/dtd/DTD/rhoalumni.htm) 1911&mdash;2009, Class of 1933
   * [Charles Valentine Schaefer Jr.](https://www.nytimes.com/1999/11/25/nyregion/charles-schaefer-jr-dies-at-85-businessman-and-philanthropist.html) 1914&mdash;1999, [Class of 1936](https://stevensarchives.contentdm.oclc.org/digital/collection/StevensYB01/id/17816/)
-  * [Alfred Fielding](https://edubilla.com/inventor/alfred-w-fielding/) 1917&mdash;1994, Class of 1939
+  * [Alfred Fielding](https://edubilla.com/inventor/alfred-w-fielding/) 1917&mdash;1994, Class of 1939, M.S. '43, and Hon.D.Eng. '86
     * [Bubble Wrap](https://en.wikipedia.org/wiki/Bubble_Wrap_(brand))
   * [Frederick Reines](https://en.wikipedia.org/wiki/Frederick_Reines) 1918&mdash;1998, Class of 1939
   * [Beatrice Hicks](https://en.wikipedia.org/wiki/Beatrice_Hicks) 1919&mdash;1979, Class of 1949 (MS physics)
