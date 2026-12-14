@@ -93,6 +93,7 @@
 ## Week 4: Who Am I? Leveraging Your Strengths for Success
 * Video [Grit: The Power of Passion and Perseverance](https://www.youtube.com/watch?v=H14bBuluwB8)
 * [Angela Duckworth](https://en.wikipedia.org/wiki/Angela_Duckworth), "Enthusiasm is common. Endurance is rare."
+  * [Angela Duckworth commencement speech to 2025 Penn GSE graduates](https://www.youtube.com/watch?v=DeXBEDXJMaQ)
 * [Motto](https://en.wikipedia.org/wiki/Motto)
   * [*Per aspera ad astra*](https://simple.wikipedia.org/wiki/Per_aspera_ad_astra)
 * [When the going gets tough, the tough get going](https://en.wikipedia.org/wiki/When_the_going_gets_tough,_the_tough_get_going)
