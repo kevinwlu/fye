@@ -245,6 +245,9 @@
     * [Bringing Down the Gatehouse](https://www.stevens.edu/news/bringing-down-gatehouse), 7 February 2019
   * [How Can We Manage Rodents in Hoboken?](https://www.hobokennj.gov/faqs/how-can-we-mitigate-rodents-in-hoboken)
     * [Protecta EVO Express Bait Station](https://www.belllabs.com/products/us/pest-control/protecta-evo-express/)
+  * [National Register of Historic Places](https://en.wikipedia.org/wiki/National_Register_of_Historic_Places) (NRHP)
+  * [National Register of Historic Places listings in Hudson County, New Jersey](https://en.wikipedia.org/wiki/National_Register_of_Historic_Places_listings_in_Hudson_County,_New_Jersey)
+  * [Little Red Lighthouse](https://en.wikipedia.org/wiki/Little_Red_Lighthouse)
 * [Stevens family](https://www.stevens.edu/discover-stevens/stevens-history/the-stevens-family)
   * [John Stevens Sr.](https://www.geni.com/people/John-Stevens-Sr/6000000003381721966) 1682&mdash;1737 came to America in 1699 at the age of 17
   * [John Stevens Jr.](https://en.wikipedia.org/wiki/John_Stevens_(New_Jersey_politician)) 1715&mdash;1792
@@ -308,8 +311,7 @@
 * [Student governments in the United States](https://en.wikipedia.org/wiki/Student_governments_in_the_United_States)
   * [American Student Government Association](https://en.wikipedia.org/wiki/American_Student_Government_Association) (ASGA)
 * [Getting to Know the Campus](https://web.stevens.edu/catalog/archive/2015-2016/campus.html)
-  * [National Register of Historic Places](https://en.wikipedia.org/wiki/National_Register_of_Historic_Places) (NRHP)
-    * [University and college buildings listed on the National Register of Historic Places](https://en.wikipedia.org/wiki/University_and_college_buildings_listed_on_the_National_Register_of_Historic_Places)
+  * [University and college buildings listed on the National Register of Historic Places](https://en.wikipedia.org/wiki/University_and_college_buildings_listed_on_the_National_Register_of_Historic_Places)
     * [Edwin A. Stevens Hall](https://en.wikipedia.org/wiki/Edwin_A._Stevens_Hall) built in 1870 and registered on February 4, 1994
     * [Morton Memorial Laboratory of Chemistry](https://en.wikipedia.org/wiki/Morton_Memorial_Laboratory_of_Chemistry) built from 1905 to 1906 and registered on 25 April 2022
     * [William Hall Walker Gymnasium](https://en.wikipedia.org/wiki/William_Hall_Walker_Gymnasium) built from 1915 to 1916 and registered on 9 May 2019
