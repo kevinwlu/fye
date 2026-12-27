@@ -316,7 +316,8 @@
 * [Restless legs syndrome](https://en.wikipedia.org/wiki/Restless_legs_syndrome) (RLS)
 * [Periodic limb movement disorder](https://en.wikipedia.org/wiki/Periodic_limb_movement_disorder) (PLMD)
 * [Fidgeting](https://en.wikipedia.org/wiki/Fidgeting)
-* [Fidget spinner](https://en.wikipedia.org/wiki/Fidget_spinner)
+  * [Fidget spinner](https://en.wikipedia.org/wiki/Fidget_spinner)
+  * [NeeDoh](https://en.wikipedia.org/wiki/NeeDoh)
 ## Week 11: Empowered to Act: Navigating Bystander Intervention
 * Video [Bystander Intervention](https://www.youtube.com/watch?v=NbVMIFQGSyA)
 * [Stevens Alerts and Stevens Guardian](https://www.stevens.edu/page-right-nav/stevens-alerts-and-rave-guardian)
