@@ -258,6 +258,8 @@
   * [Robert Livingston Stevens](https://en.wikipedia.org/wiki/Robert_L._Stevens) 1787&mdash;1856
     * [Flanged T-rail](https://en.wikipedia.org/wiki/Rail_profile#Flanged_T-rail)
     * [Gateway Program (Northeast Corridor)](https://en.wikipedia.org/wiki/Gateway_Program_(Northeast_Corridor))
+    * [Standard-gauge railway](https://en.wikipedia.org/wiki/Standard-gauge_railway)
+    * [Track gauge in the United States](https://en.wikipedia.org/wiki/Track_gauge_in_the_United_States)
   * [Edwin Augustus Stevens](https://en.wikipedia.org/wiki/Edwin_Augustus_Stevens) 1795&mdash;1868
     * [Stevens Battery](https://en.wikipedia.org/wiki/Stevens_Battery)
     * [USRC *Naugatuck*](https://en.wikipedia.org/wiki/USRC_Naugatuck)
